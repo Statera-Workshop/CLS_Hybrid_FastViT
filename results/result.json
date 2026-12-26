@@ -1,0 +1,17 @@
+{
+ "name": "edge_fastvit",
+ "group": "EDGE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight probe",
+ "metric": "top-1 accuracy (36 classes)",
+ "value": 0.9346,
+ "chance": 0.714,
+ "first10_loss": 2.31317,
+ "last10_loss": 0.13273,
+ "gpu_h": 0.013,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 08:53",
+ "notes": "FastViT-T8 (Vasu et al. 2023), training form; fastvit_t8.apple_in1k, 3.3 M parameters; ImageNet weights; 1000 steps x 64 crops at 224 px; linear probe on the frozen ImageNet features 0.7886; 26716 / 6699 crops; seed 777"
+}
